@@ -9,7 +9,9 @@ weight: 35
 .pm-card:hover { box-shadow: 0 4px 14px rgba(0,0,0,.10); transform: translateY(-2px); }
 .pm-thumb { position: relative; aspect-ratio: 16 / 9; background: #f1f1f1; display: flex; align-items: center; justify-content: center; }
 .pm-thumb span { font-weight: 700; font-size: 1.1rem; color: #555; letter-spacing: .02em; }
-.pm-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; margin: 0; }
+.pm-thumb img { display: block; width: 100%; height: auto; margin: 0; }
+.pm-thumb:has(img) { aspect-ratio: auto; background: #fff; border-bottom: 1px solid #eee; }
+.pm-thumb:has(img) span { display: none; }
 .pm-body { padding: .9rem 1rem 1.1rem; }
 .pm-source { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: #777; margin-bottom: .35rem; }
 .pm-title { font-weight: 700; font-size: 1rem; line-height: 1.35; margin-bottom: .4rem; color: #000; }
@@ -31,7 +33,7 @@ weight: 35
   <div class="pm-thumb"><span>World Bank</span><img src="/uploads/media/worldbank-report.jpg" alt="" onerror="this.remove()"></div>
   <div class="pm-body">
     <div class="pm-source">World Bank · Report</div>
-    <div class="pm-title">Education for Climate Action</div>
+    <div class="pm-title">Choosing Our Future: Education for Climate Action</div>
     <div class="pm-paper">Cites: Intergenerational Transmission of Pro-Environmental Attitudes and Behaviors</div>
   </div>
 </a>
@@ -62,5 +64,8 @@ weight: 35
     <div class="pm-paper">On: Shaping Minds: The Transformative Effects of Theatre-Based Learning</div>
   </div>
 </a>
+
+</div>
+
 
 </div>
