@@ -62,7 +62,6 @@ weight: 30
 <h2 class="pub-section">Working Papers</h2>
 
 <div class="pub">
-<span class="pub-badge progress">Working paper</span>
 <div class="pub-title"><a href="https://www.ifo.de/en/cesifo/publications/2026/working-paper/entrepreneurial-soft-skills-and-social-norms-experimental-evidence">Entrepreneurial Soft Skills and Social Norms: Experimental Evidence from Rural India</a></div>
 <div class="pub-meta">with <a href="https://sites.google.com/view/sofia-amaral/home">Sofia Amaral</a>, <a href="https://blogs.worldbank.org/en/team/i/isis-gaddis">Isis Gaddis</a>, Shirleen Manzur, Alreena Pinto and Jayati Sethi</div>
 <div class="pub-meta">CESifo Working Paper No. 13164 · <a href="https://www.socialscienceregistry.org/trials/">AEA RCT Registry</a></div>
@@ -91,61 +90,58 @@ weight: 30
 </div>
 
 <div class="pub">
-<span class="pub-badge submitted">Submitted</span>
 <div class="pub-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3799970">Are pro-environment behaviours substitutes or complements? Evidence from the field</a></div>
-<div class="pub-meta">Working Paper of the Max Planck Institute for Tax Law and Public Finance No. 2021-03</div>
+<div class="pub-meta">Working Paper of the Max Planck Institute for Tax Law and Public Finance No. 2021-03 · Submitted</div>
 <details><summary>Abstract</summary>This paper uses a field experiment among adolescents in India to study how an intervention to increase one pro-environment activity (namely, recycling single-use plastic carry bags), spills over to other pro-environment activities. The paper shows using lab and field experiments combined with survey data that (i) providing information on the need to recycle does not change recycling levels, whereas (ii) providing incentives along with the information, leads to higher recycling. There is a positive spillover from the incentive treatment to other pro-environment activities. This positive spillover is observed among subjects who respond to the incentives and increase recycling. Notably, the positive spillover is also observed among those in this treatment who do not respond to the incentives and do not change recycling behaviour. This suggests complementarities among pro-environment behaviours and that interventions may have unaccounted positive effects on non-target environment behaviours.</details>
 </div>
 
 <div class="pub">
-<span class="pub-badge submitted">Submitted</span>
 <div class="pub-title">Why do we vote? Evidence on expressive voting</div>
 <div class="pub-meta">with Afiq bin Oslan</div>
-<div class="pub-meta">Working Paper of the Max Planck Institute for Tax Law and Public Finance</div>
+<div class="pub-meta">Working Paper of the Max Planck Institute for Tax Law and Public Finance · Submitted</div>
 </div>
 
 
 <h2 class="pub-section">In progress</h2>
 
 <div class="pub">
-<span class="pub-badge review">Pre-results review</span>
+<span class="pub-badge review">Under review</span>
 <div class="pub-title">Socio-Emotional Learning through Arts Instruction: Experimental Evidence from Indian Government Schools</div>
 <div class="pub-meta">with <a href="https://ashutoshbhuradia.com/">Ashutosh Bhuradia</a> and <a href="https://www.shantanukhanna.com/">Shantanu Khanna</a></div>
-<div class="pub-meta"><a href="https://www.socialscienceregistry.org/trials/19608">AEA RCT Registry</a> · Under review at <em>Journal of Development Economics</em></div>
+<div class="pub-meta"><a href="https://www.socialscienceregistry.org/trials/19608">AEA RCT Registry</a> · <em>Journal of Development Economics</em> (pre-results review)</div>
 <div class="pub-note">Funded by the J-PAL Learning for All Initiative</div>
 <details><summary>Abstract</summary>Despite growing recognition that socio-emotional skills are critical for human capital development, evidence on whether public school systems can deliver such skills at scale in low-resource settings remains scarce. We evaluate an arts-integrated social-emotional learning (SEL) program embedded in compulsory art classes in government schools in Punjab, India. The intervention by Punjab's State Council of Education Research and Training (SCERT) provides 8+ hours of teacher training and an SEL-integrated art curriculum aligned with India's National Education Policy. We implement a school-level cluster randomized controlled trial across 200 government schools and approximately 6000 Grade 6 students, with stratification by district. The study tests whether holistic skills can be cultivated through existing instructional time and government school teachers.</details>
 </div>
 
 <div class="pub">
-<span class="pub-badge progress">Draft in preparation</span>
 <div class="pub-title">Socio-Emotional Skills and Climate Education: A Randomized Evaluation of Air Quality Curriculum in Indian Schools</div>
 <div class="pub-meta">with <a href="https://ashutoshbhuradia.com/">Ashutosh Bhuradia</a></div>
-<div class="pub-meta"><a href="https://www.socialscienceregistry.org/trials/17573">AEA RCT Registry</a></div>
+<div class="pub-meta"><a href="https://www.socialscienceregistry.org/trials/17573">AEA RCT Registry</a> · Draft under preparation</div>
 <details><summary>Abstract</summary>Climate education may shape pro-environmental preferences and behaviors where children face high exposure to climate risks but few means to adapt. We test an arts-based curriculum that integrates social-emotional learning with climate education through poetry, theatre, and storytelling in a randomized trial across 110 classrooms in low-income Indian schools. The curriculum centers on air pollution as a locally salient issue and aims to make climate change personally relevant while fostering collective engagement. We estimate effects on knowledge, attitudes, individual protective actions, classroom-level public-good contributions, prosocial donations, and information-seeking about air quality, providing experimental evidence on how school-based interventions can influence environmental behavior in developing-country settings.</details>
 </div>
 
 <div class="pub">
-<span class="pub-badge progress">Data collection completed</span>
 <div class="pub-title">Ignoring Environmental Impact: Strategic Ignorance to be Seen as Green</div>
 <div class="pub-meta">with Paul Meißner and <a href="https://www.tax.mpg.de/en/public_economics/public_economics_people/sven_arne_simon.html">Sven Simon</a></div>
+<div class="pub-meta">Data collection completed</div>
 </div>
 
 <div class="pub">
-<span class="pub-badge progress">Funding secured</span>
 <div class="pub-title">Seasonal Discounting and Underinvestment in Air Pollution Protection Measures: Field Experiment in Delhi</div>
 <div class="pub-meta">with <a href="https://sites.google.com/view/ahanaecon/home">Ahana Basistha</a> and Andreas Pondorfer</div>
+<div class="pub-meta">Funding secured</div>
 </div>
 
 <div class="pub">
-<span class="pub-badge progress">Pilot</span>
 <div class="pub-title">AI-Assisted Learning in Schools: Experimental Evidence from India</div>
 <div class="pub-meta">with <a href="https://nishithprakash.com/">Nishith Prakash</a> and <a href="https://sites.google.com/site/sohamsahoo/">Soham Sahoo</a></div>
+<div class="pub-meta">Pilot</div>
 </div>
 
 <div class="pub">
-<span class="pub-badge progress">Data collection ongoing</span>
 <div class="pub-title">Information Campaigns, Environment Norms, and Behavior: Evidence from the Field</div>
 <div class="pub-meta">with <a href="https://www.esther-blanco.com/bio">Esther Blanco</a></div>
+<div class="pub-meta">Data collection ongoing</div>
 <div class="pub-note">Part of the broader project <a href="https://sites.google.com/view/cooperation4climate/home">#Cooperate4Climate</a></div>
 <details><summary>Abstract</summary>Information campaigns that aim to encourage pro-environment activities are a widely popular policy instrument. In addition to closing the information gap related to target behaviours, such interventions can potentially change the beliefs that individuals hold about the appropriateness of these behaviours. This is particularly likely in the context of environment behaviours because of the normative nature of interventions, where a 'correct' behaviour is often encouraged. We look at whether individuals respond to information campaigns in the environmental domain because of their informational value or because they expect the campaign to change the social norm around these behaviours, and want to adhere to these new norms. We aim to separately identify these two channels through a field experiment.</details>
 </div>
