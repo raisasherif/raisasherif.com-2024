@@ -5,7 +5,7 @@ weight: 60
 
 <strong style="color:#000;">Professional Development</strong><br> <span style="color:#000;">Coordinator · <a href="https://idea.devecon.org/career-skills.html">Career Skills Series</a> · <a href="https://idea.devecon.org/">International Development Economics Association (IDEA)</a> · 2026–present</span>
 
-I co-organize online sessions for development economists on topics ranging from applying to PhD programs and writing research papers to securing grants and navigating the academic job market.
+I co-organize online sessions for development economists on topics ranging from applying to PhD programs and writing research papers and securing grants.
 
 <strong style="color:#000;">Advisory</strong><br> <span style="color:#000;">Advisor · <a href="https://venturevillage.world/">Venture Village</a> (EU) · 2021–present</span>
 
