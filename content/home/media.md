@@ -20,6 +20,15 @@ weight: 35
 
 <div class="pm-grid">
 
+<a class="pm-card" href="https://www.ideasforindia.in/topics/environment/teaching-children-about-climate-change-shifts-their-parents-choices" target="_blank" rel="noopener">
+  <div class="pm-thumb"><span>Ideas for India</span><img src="/uploads/media/ideasforindia.jpg" alt="" onerror="this.remove()"></div>
+  <div class="pm-body">
+    <div class="pm-source">Ideas for India · Article</div>
+    <div class="pm-title">Teaching children about climate change shifts their parents’ choices</div>
+    <div class="pm-paper">On: Intergenerational Transmission of Pro-Environmental Attitudes and Behaviors</div>
+  </div>
+</a>
+
 <a class="pm-card" href="https://voxdev.org/topic/energy-environment/teaching-children-about-climate-change-shifts-their-parents-choices" target="_blank" rel="noopener">
   <div class="pm-thumb"><span>VoxDev</span><img src="/uploads/media/voxdev.jpg" alt="" onerror="this.remove()"></div>
   <div class="pm-body">
@@ -69,3 +78,5 @@ weight: 35
 
 
 </div>
+
+
